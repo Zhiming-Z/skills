@@ -1,0 +1,7 @@
+interface:
+  display_name: "Daily Risk Audit Report"
+  short_description: "生成清晰的每日风控稽核日报"
+  default_prompt: "Use $daily-risk-audit-report to generate yesterday's micro-batch risk audit report."
+
+policy:
+  allow_implicit_invocation: true
